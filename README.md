@@ -43,38 +43,6 @@ I'm open to professional opportunities, freelance projects and meaningful collab
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
 
----
-
-## 🚀 Featured Projects
-
-### Legit Hair Marketplace
-
-A full-stack e-commerce marketplace designed to connect hair product vendors with customers through an accessible and user-friendly digital platform.
-
-**Focus:** E-commerce, backend development, database management, and API integration.
-
-[View Backend](YOUR_BACKEND_LINK) · [View Frontend](YOUR_FRONTEND_LINK)
-
-### SAGE LMS
-
-A learning management platform designed to support digital education and course management.
-
-Contributed to backend development using Node.js, Express.js, TypeScript, and PostgreSQL, alongside API configuration and testing.
-
-**Focus:** Backend architecture, database configuration, and RESTful APIs.
-
-[View Project](YOUR_PROJECT_LINK)
-
-### TestStore
-
-A full-stack e-commerce application built to demonstrate practical software development, from frontend interfaces to backend services and database integration.
-
-**Focus:** Full-stack development, application architecture, and API integration.
-
-[View Project](YOUR_PROJECT_LINK)
-
----
-
 ## 💼 What I Do
 
 - Full Stack Web Development
@@ -98,7 +66,7 @@ A full-stack e-commerce application built to demonstrate practical software deve
 
  📊 GitHub Activity
 
-![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=github-dark&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com?user=omegacarlos1&theme=github-dark&hide_border=true)
 
 ---
 
@@ -112,11 +80,6 @@ I'm interested in working with individuals, startups, and businesses looking to 
 
 <div align="center">
 
-### EOLAN DIGITAL
-
-**Building Digital Experiences**
-
-Turning ideas into solutions, one line of code at a time.
 
 </div>
 
