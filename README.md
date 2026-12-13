@@ -2,7 +2,7 @@
 
 👋 Hi, I'm Egbedayo Olanrewaju
 
-### Full Stack Developer · Backend Developer · Founder of EOLAN DIGITAL
+### Full Stack Engineer · Backend Developer · Founder of EOLAN DIGITAL
 
 **Building Digital Experiences. Solving Real-World Problems.**
 
